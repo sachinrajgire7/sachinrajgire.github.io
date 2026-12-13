@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SR Digital World | Video Editing & Digital Content Studio</title>
+<meta name="description" content="SR Digital World: professional video editing, reels, brand films and motion graphics by Sachin Rajgire.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f7f5f2;--surface:#fff;--text:#14161c;--muted:#5d6370;--line:#e3dfd8;--accent:#e8400c;--accent2:#ff9a3c;--wa:#1faa59;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0d12;--surface:#14171f;--text:#f2f3f6;--muted:#9aa1b0;--line:#252a36;--accent:#ff5a1f;--accent2:#ffb347}}
+:root[data-theme="dark"]{--bg:#0b0d12;--surface:#14171f;--text:#f2f3f6;--muted:#9aa1b0;--line:#252a36;--accent:#ff5a1f;--accent2:#ffb347}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));height:100%}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px)}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.logo{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.15rem;white-space:nowrap}
+.logo b{color:var(--accent)}
+nav{display:flex;gap:22px;font-size:.92rem;color:var(--muted)}
+nav a:hover{color:var(--text)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:6px 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;font-size:.95rem;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:0}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn.wa{background:var(--wa)}
+.btn:hover{filter:brightness(1.08)}
+.hero{padding:76px 0 40px;position:relative}
+.hero::before{content:"";position:absolute;top:-80px;right:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--accent) 0%,transparent 70%);opacity:.18;pointer-events:none}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:16px}
+.hero h1{font-size:clamp(2.4rem,7vw,4.6rem);letter-spacing:-.02em;max-width:14ch}
+.hero h1 span{background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:56ch;color:var(--muted);font-size:1.1rem;margin:20px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px}
+.stat b{display:block;font-family:"Space Grotesk",sans-serif;font-size:1.8rem}
+.stat span{font-size:.85rem;color:var(--muted)}
+.brands{padding:26px 0;border-block:1px solid var(--line);margin-top:34px}
+.brands small{display:block;text-align:center;color:var(--muted);letter-spacing:.14em;text-transform:uppercase;font-size:.72rem;margin-bottom:12px}
+.brands div{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;font-family:"Space Grotesk",sans-serif;font-weight:600;color:var(--muted)}
+section{padding:68px 0}
+.eyebrow{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h2{font-size:clamp(1.9rem,4.5vw,2.8rem);margin:10px 0 12px;letter-spacing:-.01em}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 28px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{background:var(--surface);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.88rem;font-weight:500}
+.filters button.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{display:flex;flex-direction:column;text-align:left;padding:0;color:inherit;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--accent)}
+.thumb{position:relative;width:100%;aspect-ratio:16/10;display:flex;align-items:flex-end;padding:14px;background:linear-gradient(135deg,hsl(var(--h) 78% 38%),hsl(calc(var(--h) + 40) 85% 20%));color:#fff}
+.thumb::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 15%,rgba(255,255,255,.28),transparent 55%)}
+.play{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(255,255,255,.2);border:1.5px solid rgba(255,255,255,.7);backdrop-filter:blur(4px);display:grid;place-items:center;transition:transform .2s}
+.card:hover .play{transform:scale(1.1)}
+.play::after{content:"";margin-left:4px;border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent}
+.chip{position:relative;font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.35);padding:4px 10px;border-radius:999px}
+.info{padding:16px 18px 18px}
+.info h3{font-size:1.06rem;margin-bottom:6px}
+.info p{margin:0;font-size:.88rem;color:var(--muted)}
+.card.big{grid-column:span 2}
+.card.big .thumb{aspect-ratio:auto;min-height:270px}
+.srv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.srv div,.step{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:22px}
+.srv i{font-style:normal;font-size:1.5rem}
+.srv h3{font-size:1.1rem;margin:10px 0 6px}
+.srv p,.step p{margin:0;color:var(--muted);font-size:.9rem}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.step b{font-family:"Space Grotesk",sans-serif;font-size:2rem;color:var(--accent);display:block;margin-bottom:6px}
+.step h3{font-size:1.05rem;margin-bottom:6px}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:start}
+.about p{color:var(--muted);margin:0 0 14px}
+.list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.list li{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.92rem}
+.list li b{display:block}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:28px;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:34px}
+.contact h2{margin-top:8px}
+.direct{display:grid;gap:10px;margin-top:20px}
+.links{display:flex;flex-wrap:wrap;gap:16px;margin-top:18px;color:var(--muted);font-size:.92rem}
+.links a{border-bottom:1px solid var(--line)}
+.links a:hover{color:var(--accent)}
+form{display:grid;gap:12px}
+label{font-size:.82rem;font-weight:600;color:var(--muted)}
+input,select,textarea{width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+textarea{min-height:96px;resize:vertical}
+footer{padding:28px 0 90px;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:25;display:flex;align-items:center;gap:8px;background:var(--wa);color:#fff;font-weight:600;padding:13px 20px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(0,0,0,.78)}
+.modal.open{display:flex}
+.mbox{width:100%;max-width:900px;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.mhead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px}
+.mhead h3{font-size:1rem}
+.mhead button{background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:6px 12px}
+.frame{aspect-ratio:16/9;background:#000}
+.frame iframe{width:100%;height:100%;border:0;display:block}
+.mfoot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;font-size:.85rem;color:var(--muted)}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:820px){nav{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px}nav.open{display:flex}nav a{padding:12px 0}.menu{display:block}.hdr-btn{display:none}.stats{grid-template-columns:repeat(2,1fr)}.grid,.srv{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.about,.contact{grid-template-columns:1fr}.hero{padding-top:44px}}
+@media (max-width:560px){.grid,.srv,.steps{grid-template-columns:1fr}.card.big{grid-column:auto}.card.big .thumb{min-height:0;aspect-ratio:16/10}.contact{padding:24px 18px}.fab span{display:none}.fab{padding:14px 16px}}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top">SR <b>Digital</b> World</a>
+<nav id="nav"><a href="#showreel">Showreel</a><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+<a class="btn wa hdr-btn" data-wa href="#">💬 WhatsApp</a>
+<button class="menu" id="menu" aria-label="Menu">Menu</button>
+</div></header>
+
+<main id="top">
+<div class="wrap hero">
+<span class="tag">Video Editing · Motion Graphics · Social Growth</span>
+<h1>Stories that <span>stop the scroll.</span></h1>
+<p>SR Digital World is a creative studio by Sachin Rajgire. We turn raw footage into polished reels, brand films and news-grade videos that hold attention and deliver results.</p>
+<div class="cta"><a class="btn" href="#showreel">Watch Showreel</a><a class="btn wa" data-wa href="#">💬 Chat on WhatsApp</a></div>
+<div class="stats">
+<div class="stat"><b>7+</b><span>Years of professional editing</span></div>
+<div class="stat"><b>71K+</b><span>Instagram community</span></div>
+<div class="stat"><b>1M+</b><span>Views grown on news channels</span></div>
+<div class="stat"><b>6</b><span>Languages spoken</span></div>
+</div>
+<div class="brands"><small>Brands featured in my work</small><div><span>Royal Oak</span><span>Jio</span><span>OLAY</span><span>Vivo</span><span>The Derma Co.</span><span>True Elements</span><span>Barbeque Nation</span><span>Luxmi Jewellery</span><span>KRA Jewellers</span><span>PRIDE</span></div></div>
+</div>
+
+<section id="showreel"><div class="wrap">
+<span class="eyebrow">Latest Work</span>
+<h2>Showreel</h2>
+<p class="lead">Recent reels, brand promos, product videos and explainers. Tap any project to play it.</p>
+<div class="filters" id="filters"></div>
+<div class="grid" id="grid"></div>
+<p style="margin-top:24px"><a class="btn ghost" id="pf" target="_blank" rel="noopener" href="#">View Full Portfolio ↗</a></p>
+</div></section>
+
+<section id="services"><div class="wrap">
+<span class="eyebrow">What I Do</span>
+<h2>Services</h2>
+<p class="lead">End-to-end video support, from the first cut to the final export.</p>
+<div class="srv">
+<div class="rv"><i>🎬</i><h3>Reels &amp; Shorts Editing</h3><p>Hook-first edits with captions, sound design and trending formats for Instagram and YouTube.</p></div>
+<div class="rv"><i>✨</i><h3>Motion Graphics</h3><p>Animated titles, data visuals, lower thirds and brand-style overlays.</p></div>
+<div class="rv"><i>📺</i><h3>News &amp; Channel Editing</h3><p>Broadcast-quality edits, teleprompter-ready scripts and complete channel workflow management.</p></div>
+<div class="rv"><i>🎙️</i><h3>Podcast Editing</h3><p>Clean audio, multi-cam cuts and highlight clips for promotion.</p></div>
+<div class="rv"><i>🧭</i><h3>Brand &amp; Campaign Films</h3><p>Product films and campaign videos with cinematic grading.</p></div>
+<div class="rv"><i>📈</i><h3>YouTube &amp; Instagram Growth</h3><p>Channel strategy, content planning and views growth from the starting stage.</p></div>
+</div></div></section>
+
+<section id="process"><div class="wrap">
+<span class="eyebrow">How It Works</span>
+<h2>A simple, reliable process</h2>
+<p class="lead">Clear communication and on-time delivery at every stage.</p>
+<div class="steps">
+<div class="step rv"><b>01</b><h3>Brief</h3><p>Share your goal, footage and references on WhatsApp or email.</p></div>
+<div class="step rv"><b>02</b><h3>Edit</h3><p>I prepare the first cut with pacing, graphics and sound.</p></div>
+<div class="step rv"><b>03</b><h3>Revisions</h3><p>Feedback is applied quickly until you are fully satisfied.</p></div>
+<div class="step rv"><b>04</b><h3>Delivery</h3><p>Final export in the right format for every platform.</p></div>
+</div>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div class="rv">
+<span class="eyebrow">About</span>
+<h2>Sachin Rajgire</h2>
+<p>I am a freelance video editor and content creator with over seven years of experience across news channels, social media and brand content. My work spans reels with motion graphics, podcast editing and news production.</p>
+<p>I have helped grow several YouTube news channels from zero to million-level views, and I run a 71K+ travel and lifestyle Instagram page with scripted Hindi voiceover reels. I work in Hindi and English, and I am comfortable with Punjabi, Marathi, Gujarati and Marwari audiences.</p>
+</div>
+<ul class="list rv">
+<li><b>Senior Editor &amp; Channel In-charge</b>AR News Harda, leading a team of editors (2024–2026)</li>
+<li><b>Guidance Role</b>Agnichakra Live News, ongoing</li>
+<li><b>Experience Across</b>Janta News, Makdayi Express, ARI News, Savi News India</li>
+<li><b>Creator</b>Personal Instagram page and the city page “Harda Wale”</li>
+</ul>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="contact rv">
+<div>
+<span class="eyebrow">Contact</span>
+<h2>Let’s create something worth watching.</h2>
+<p class="lead" style="margin:12px 0 0">Share your idea or footage and I will reply with a clear plan and timeline. WhatsApp is the fastest way to reach me.</p>
+<div class="direct">
+<a class="btn wa" data-wa href="#">💬 Message on WhatsApp</a>
+<a class="btn ghost" id="mail" href="#">✉️ Email Me</a>
+<a class="btn ghost" id="tel" href="#">📞 Call</a>
+</div>
+<div class="links"><a id="ig" target="_blank" rel="noopener" href="#">Instagram ↗</a><span>Harda, Madhya Pradesh, India</span></div>
+</div>
+<form id="form">
+<label>Your name<input id="fn" required placeholder="Full name"></label>
+<label>Service needed<select id="fs"><option>Reels &amp; Shorts Editing</option><option>Brand / Campaign Film</option><option>Motion Graphics</option><option>News / Channel Editing</option><option>Podcast Editing</option><option>Channel Growth</option><option>Something else</option></select></label>
+<label>Project details<textarea id="fm" placeholder="Tell me about your project, deadline and budget"></textarea></label>
+<button class="btn wa" type="submit">Send on WhatsApp →</button>
+</form>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">© 2026 SR Digital World · Sachin Rajgire · All rights reserved</div></footer>
+<a class="fab" data-wa href="#" aria-label="WhatsApp">💬 <span>WhatsApp</span></a>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="mbox">
+<div class="mhead"><h3 id="mt"></h3><button id="mc">Close ✕</button></div>
+<div class="frame" id="frame"></div>
+<div class="mfoot"><span>If the video does not play here, open it directly in Google Drive.</span><a class="btn ghost" id="mo" target="_blank" rel="noopener" href="#">Open in Drive ↗</a></div>
+</div></div>
+
+<script>
+/* ===== EDIT HERE: your details and videos ===== */
+const CONFIG={
+  whatsapp:"919285051647",              // country code + number, no + or spaces
+  email:"sachinrajgire79@gmail.com",
+  phone:"+919285051647",
+  instagram:"https://www.instagram.com/sachinrajgireofficial",
+  portfolio:"https://drive.google.com/drive/folders/1mOra49b89vz4Q0QjZfWY8N1FKmtPtBPU",
+  waMessage:"Hello SR Digital World, I would like to discuss a video project."
+};
+// cat: reel | brand | product | explainer   ·   id = Google Drive file ID   ·   h = card colour (0-360)
+const VIDEOS=[
+ {t:"Creator Lifestyle: Short-Form Showcase",d:"Fast, personality-driven lifestyle reel built for social reach.",cat:"reel",id:"1jWElU5Y9-teZ2SGXo8XValSYfquOf7XQ",h:18,big:1},
+ {t:"Fashion: Fit Check Series",d:"Snappy outfit reel with rhythm-matched cuts.",cat:"reel",id:"1fvy5n_UySzAT2SROTdkFAO_PH4KqEqsc",h:320},
+ {t:"Kids Reading Club: Community Promo",d:"Warm, story-led promo for a community initiative.",cat:"brand",id:"1ts8kGxFVEFdeee1u4sWSKIrL8JcMh4Cu",h:150},
+ {t:"Barbeque Nation Meerut: Buffet Offer",d:"Appetising offer promo with strong call-to-action.",cat:"brand",id:"1_kRzOQuLvP34ezr77XA__YBSGqYOY69Z",h:8},
+ {t:"Luxmi Jewellery: Brand Promo",d:"Elegant jewellery reel with rich colour grading.",cat:"brand",id:"1fsCVW5vgjKwKfhPVDEMOll6_U_E48yEZ",h:42},
+ {t:"KRA Jewellers: 1930s Look Recreation",d:"Period-style recreation with vintage grading.",cat:"brand",id:"1qTVsUgV9j5R78yswtdt4KOJqDm2ZhVB3",h:30},
+ {t:"The Hair Affair x Beauty Gang",d:"Beauty ritual reel with smooth, soft transitions.",cat:"product",id:"1M1YYcrI0kZ-RnU0dTUv6SfYM_VAPoqGm",h:340},
+ {t:"OLAY: Ultra Firming Serum",d:"Clean, glossy skincare product reel.",cat:"product",id:"1Hmb9RcnLhnqi2jdzYae6ldKPGbYi5LBS",h:300},
+ {t:"Vivo V80 x SS Mobiles",d:"Fast-cut smartphone feature showcase.",cat:"product",id:"15zG4V9jVhu6a6SszUThfIQf9gN5_CAjG",h:225},
+ {t:"Defence Manufacturing: Explainer Reel",d:"Data-driven motion graphics for a national story.",cat:"explainer",id:"1vOMqfR1ighWt1guFSMV1063Z3kwZFU8s",h:160},
+ {t:"Salary Slip & Tax Planning",d:"Complex finance simplified with animated explainers.",cat:"explainer",id:"1I1m1YuMZ2vetJJ4XooMTT0xAmkXbzG8g",h:195},
+ {t:"India Waterways: Infrastructure Explainer",d:"Clear visual storytelling on infrastructure growth.",cat:"explainer",id:"1z4aIVLHDrzbcwtNzx2_Yb3ZdkuZN0Ejw",h:205}
+];
+const CATS={all:"All",reel:"Reels",brand:"Brand & Promo",product:"Product",explainer:"Explainers"};
+/* ===== end of editable area ===== */
+
+const $=s=>document.querySelector(s);
+const wa=(m)=>"https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent(m||CONFIG.waMessage);
+document.documentElement.classList.add("js");
+document.querySelectorAll("[data-wa]").forEach(a=>{a.href=wa();a.target="_blank";a.rel="noopener"});
+$("#mail").href="mailto:"+CONFIG.email;
+$("#tel").href="tel:"+CONFIG.phone;$("#tel").textContent="📞 Call "+CONFIG.phone;
+$("#ig").href=CONFIG.instagram;$("#pf").href=CONFIG.portfolio;
+
+let cur="all";
+function render(){
+  const g=$("#grid");g.textContent="";
+  const list=VIDEOS.filter(v=>cur==="all"||v.cat===cur);
+  list.forEach((v,i)=>{
+    const b=document.createElement("button");
+    b.className="card rv"+(v.big&&cur==="all"&&i===0?" big":"");
+    b.innerHTML='<div class="thumb" style="--h:'+v.h+'"><span class="play"></span><span class="chip"></span></div><div class="info"><h3></h3><p></p></div>';
+    b.querySelector(".chip").textContent=CATS[v.cat];
+    b.querySelector("h3").textContent=v.t;
+    b.querySelector("p").textContent=v.d;
+    b.onclick=()=>openVideo(v);
+    g.appendChild(b);io.observe(b);
+  });
+}
+function filters(){
+  const f=$("#filters");
+  Object.keys(CATS).forEach(k=>{
+    const b=document.createElement("button");b.textContent=CATS[k];if(k===cur)b.className="on";
+    b.onclick=()=>{cur=k;f.querySelectorAll("button").forEach(x=>x.className="");b.className="on";render()};
+    f.appendChild(b);
+  });
+}
+function openVideo(v){
+  $("#mt").textContent=v.t;
+  $("#mo").href="https://drive.google.com/file/d/"+v.id+"/view";
+  $("#frame").innerHTML='<iframe src="https://drive.google.com/file/d/'+v.id+'/preview" allow="autoplay; fullscreen" allowfullscreen title="Video player"></iframe>';
+  $("#modal").classList.add("open");document.body.style.overflow="hidden";
+}
+function closeVideo(){$("#modal").classList.remove("open");$("#frame").textContent="";document.body.style.overflow=""}
+$("#mc").onclick=closeVideo;
+$("#modal").onclick=e=>{if(e.target.id==="modal")closeVideo()};
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeVideo()});
+$("#menu").onclick=()=>$("#nav").classList.toggle("open");
+$("#nav").onclick=()=>$("#nav").classList.remove("open");
+$("#form").onsubmit=e=>{
+  e.preventDefault();
+  const m="Hello SR Digital World, my name is "+$("#fn").value.trim()+". I need: "+$("#fs").value+"."+($("#fm").value.trim()?" Details: "+$("#fm").value.trim():"");
+  window.open(wa(m),"_blank","noopener");
+};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});
+filters();render();
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
